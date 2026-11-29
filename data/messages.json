@@ -1,11 +1,11 @@
 [
   {
-    "id": "msg_1795601804641_bc9iv",
-    "name": "Client Test",
-    "email": "client@example.com",
+    "id": "msg_1795948147249_tbtf0",
+    "name": "Inquiry Test",
+    "email": "inquiry@example.com",
     "projectType": "Business Website",
-    "message": "I want a clean affordable business website.",
-    "createdAt": "2026-11-25T10:16:44.641Z",
+    "message": "Testing Send Inquiry endpoint.",
+    "createdAt": "2026-11-29T10:29:07.249Z",
     "deliveryMethod": "stored_only"
   }
 ]

@@ -120,7 +120,7 @@ export function Navbar() {
               }}
               className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#2563EB] hover:bg-[#1D4ED8] rounded-lg transition-all duration-200 shadow-sm shadow-[#2563EB]/25 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#3B82F6]"
             >
-              <span>Get a Website</span>
+              <span>Send Inquiry</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
 

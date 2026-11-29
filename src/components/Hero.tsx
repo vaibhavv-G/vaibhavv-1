@@ -1,12 +1,11 @@
 import { motion } from 'motion/react';
 import {
-  Linkedin,
   ArrowRight,
   CheckCircle2,
   MapPin,
 } from 'lucide-react';
 import { PERSONAL_INFO, KEY_METRICS } from '../data/portfolioData.ts';
-import { YouTubeLogo, InstagramLogo } from './SocialIcons.tsx';
+import { WhatsAppLogo, YouTubeLogo, InstagramLogo } from './SocialIcons.tsx';
 
 export function Hero() {
   const scrollTo = (id: string) => {
@@ -82,7 +81,7 @@ export function Hero() {
                 onClick={() => scrollTo('contact')}
                 className="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold text-white bg-[#2563EB] hover:bg-[#1D4ED8] rounded-xl transition-all duration-200 shadow-lg shadow-[#2563EB]/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1120] focus-visible:ring-[#3B82F6]"
               >
-                <span>Get Your Website</span>
+                <span>Send Inquiry</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
 
@@ -95,42 +94,43 @@ export function Hero() {
               </button>
             </div>
 
-            {/* Social Links & Location */}
+            {/* 3 Quick Direct Buttons: WhatsApp, YouTube, Instagram */}
             <div className="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
               <div className="flex flex-wrap items-center gap-2.5">
+                <a
+                  href={PERSONAL_INFO.whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Chat on WhatsApp"
+                  className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/30 text-xs font-semibold text-white transition-all"
+                  title="Chat with Vaibhav on WhatsApp"
+                >
+                  <WhatsAppLogo className="w-4 h-4 shrink-0" />
+                  <span>WhatsApp</span>
+                </a>
+
                 <a
                   href={PERSONAL_INFO.youtube}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="YouTube @miniaiyt"
-                  className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-medium text-slate-200 hover:text-white transition-all"
+                  className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/12 border border-white/15 text-xs font-semibold text-slate-100 hover:text-white transition-all"
                   title="YouTube @miniaiyt"
                 >
                   <YouTubeLogo className="w-4 h-4 shrink-0" />
-                  <span>@miniaiyt</span>
+                  <span>YouTube</span>
                 </a>
 
                 <a
                   href={PERSONAL_INFO.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Instagram @vaibhavvv_275"
-                  className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-medium text-slate-200 hover:text-white transition-all"
-                  title="Instagram @vaibhavvv_275"
+                  aria-label="Instagram @v4ibhav_x14"
+                  className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/12 border border-white/15 text-xs font-semibold text-slate-100 hover:text-white transition-all"
+                  title="Instagram @v4ibhav_x14"
                 >
                   <InstagramLogo className="w-4 h-4 shrink-0" />
                   <span>Instagram</span>
-                </a>
-
-                <a
-                  href={PERSONAL_INFO.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Vaibhav Garad on LinkedIn"
-                  className="p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 border border-white/10 transition-all"
-                  title="LinkedIn"
-                >
-                  <Linkedin className="w-4 h-4" />
                 </a>
               </div>
 

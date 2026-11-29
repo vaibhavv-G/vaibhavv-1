@@ -1,6 +1,6 @@
 import { ArrowUp } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData.ts';
-import { YouTubeLogo, InstagramLogo } from './SocialIcons.tsx';
+import { WhatsAppLogo, YouTubeLogo, InstagramLogo } from './SocialIcons.tsx';
 
 export function Footer() {
   const scrollToTop = () => {
@@ -19,7 +19,19 @@ export function Footer() {
           <span>Website Developer (50+ Businesses Served)</span>
         </div>
 
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center justify-center gap-2.5">
+          <a
+            href={PERSONAL_INFO.whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+            className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-colors"
+            title="Chat on WhatsApp"
+          >
+            <WhatsAppLogo className="w-4 h-4" />
+            <span>WhatsApp</span>
+          </a>
+
           <a
             href={PERSONAL_INFO.youtube}
             target="_blank"
@@ -36,15 +48,15 @@ export function Footer() {
             href={PERSONAL_INFO.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Instagram @vaibhavvv_275"
+            aria-label="Instagram @v4ibhav_x14"
             className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-colors"
-            title="Instagram @vaibhavvv_275"
+            title="Instagram @v4ibhav_x14"
           >
             <InstagramLogo className="w-4 h-4" />
-            <span>Instagram</span>
+            <span>@v4ibhav_x14</span>
           </a>
 
-          <p className="hidden md:block">© 2026 Vaibhav Garad.</p>
+          <p className="hidden lg:block ml-1">© 2026 Vaibhav Garad.</p>
 
           <button
             type="button"
